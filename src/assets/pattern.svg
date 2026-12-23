@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" fill="none" stroke="#FFE2C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- coffee cup -->
+  <g transform="translate(34 42) rotate(-12)">
+    <path d="M0 14h34v16a14 14 0 0 1-14 14h-6A14 14 0 0 1 0 30z"/>
+    <path d="M34 18h5a7 7 0 0 1 0 14h-5"/>
+    <path d="M10 8c-3-3 3-5 0-9M22 8c-3-3 3-5 0-9"/>
+    <path d="M-6 50h46"/>
+  </g>
+  <!-- cupcake -->
+  <g transform="translate(200 30) rotate(10)">
+    <path d="M4 26l5 26h26l5-26z"/>
+    <path d="M15 30l2 20M27 30l-2 20"/>
+    <path d="M2 26a9 9 0 0 1 5-16 11 11 0 0 1 21-4 9 9 0 0 1 10 20z"/>
+    <circle cx="22" cy="-1" r="4" stroke="#FF8A00"/>
+  </g>
+  <!-- donut -->
+  <g transform="translate(120 140)">
+    <circle cx="24" cy="24" r="22"/>
+    <circle cx="24" cy="24" r="7"/>
+    <path d="M10 16l4-3M30 8l4 2M38 26l2 4M16 36l-3 3M28 38l4 1" stroke="#FF8A00"/>
+  </g>
+  <!-- ice cream cone -->
+  <g transform="translate(250 170) rotate(-14)">
+    <path d="M2 22l14 38 14-38"/>
+    <path d="M6 32h20M10 42h12"/>
+    <path d="M0 22a8 8 0 0 1 4-14 11 11 0 0 1 22-2 8 8 0 0 1 6 16z"/>
+  </g>
+  <!-- coffee bean -->
+  <g transform="translate(60 200) rotate(35)">
+    <ellipse cx="12" cy="16" rx="11" ry="15"/>
+    <path d="M12 2c-6 8 6 20 0 28"/>
+  </g>
+  <!-- macaron -->
+  <g transform="translate(40 268) rotate(-8)">
+    <path d="M0 10a18 9 0 0 1 36 0z"/>
+    <path d="M0 14h36"/>
+    <path d="M0 18a18 8 0 0 0 36 0z"/>
+  </g>
+  <!-- sparkles -->
+  <path d="M150 50l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" stroke="#FF8A00"/>
+  <path d="M290 110l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+  <path d="M180 270l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" stroke="#FF8A00"/>
+  <path d="M100 100l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z"/>
+  <!-- heart -->
+  <path d="M262 286c-7-5-11-8-11-12a5.5 5.5 0 0 1 11-2 5.5 5.5 0 0 1 11 2c0 4-4 7-11 12z" stroke="#FF8A00"/>
+</svg>
